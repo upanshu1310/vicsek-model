@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+div {
+  color: white;
+  background-color: #222222;
+  padding: 10px;
+  margin: 5px 0;
+}
